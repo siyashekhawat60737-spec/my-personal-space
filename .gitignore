@@ -34,3 +34,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Windows reserved device names
+nul
+con
+prn
+aux
+com[0-9]
+lpt[0-9]
